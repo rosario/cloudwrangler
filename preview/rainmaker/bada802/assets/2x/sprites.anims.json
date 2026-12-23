@@ -1,0 +1,108 @@
+{
+ "anims": {
+  "fx/bolt": {
+   "frames": [
+    "fx/bolt_0",
+    "fx/bolt_1",
+    "fx/bolt_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/dot": {
+   "frames": [
+    "fx/dot_0",
+    "fx/dot_1",
+    "fx/dot_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/drop": {
+   "frames": [
+    "fx/drop_0",
+    "fx/drop_1",
+    "fx/drop_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/poof": {
+   "frames": [
+    "fx/poof_0",
+    "fx/poof_1",
+    "fx/poof_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/puff": {
+   "frames": [
+    "fx/puff_0",
+    "fx/puff_1",
+    "fx/puff_2",
+    "fx/puff_3"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/sparkle": {
+   "frames": [
+    "fx/sparkle_0",
+    "fx/sparkle_1",
+    "fx/sparkle_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/splash": {
+   "frames": [
+    "fx/splash_0",
+    "fx/splash_1",
+    "fx/splash_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/trail": {
+   "frames": [
+    "fx/trail_0",
+    "fx/trail_1",
+    "fx/trail_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "fx/wind": {
+   "frames": [
+    "fx/wind_0",
+    "fx/wind_1",
+    "fx/wind_2"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  },
+  "player/walk": {
+   "frames": [
+    "player/walk_0",
+    "player/walk_1"
+   ],
+   "fps": 12,
+   "loop": true,
+   "events": []
+  }
+ },
+ "meta": {
+  "name": "sprites",
+  "variant": "2x"
+ }
+}

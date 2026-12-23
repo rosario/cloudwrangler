@@ -1,1 +1,13 @@
-{}
+{
+  "rainmaker": {
+    "branch": "worktree-rainmaker",
+    "builds": [
+      {
+        "hash": "bada802",
+        "sha": "bada80217afbc3505d167196a8777a9db25a956b",
+        "date": "2026-12-23T17:05:53.000Z",
+        "subject": "Reward aimed squeezes with Rainbursts, speed up comebacks and publish playable branch previews"
+      }
+    ]
+  }
+}
