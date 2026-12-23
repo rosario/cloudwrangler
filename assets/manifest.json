@@ -1,0 +1,59 @@
+{
+ "bundles": {
+  "sprites": {
+   "hidpi": true,
+   "animations": 10,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1512x1024"
+     ],
+     "files": [
+      "sprites.webp",
+      "sprites.json",
+      "sprites.anims.json"
+     ],
+     "frames": 138,
+     "vramMB": 5.91,
+     "diskKB": 621
+    },
+    "2x": {
+     "pages": [
+      "2868x2048"
+     ],
+     "files": [
+      "sprites.webp",
+      "sprites.json",
+      "sprites.anims.json"
+     ],
+     "frames": 138,
+     "vramMB": 22.41,
+     "diskKB": 1598
+    }
+   }
+  },
+  "world": {
+   "hidpi": false,
+   "animations": 0,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2048x2040"
+     ],
+     "files": [
+      "world.webp",
+      "world.json",
+      "world.anims.json"
+     ],
+     "frames": 60,
+     "vramMB": 15.94,
+     "diskKB": 893
+    }
+   }
+  }
+ },
+ "totalVramMB": {
+  "1x": 21.85,
+  "2x": 22.41
+ }
+}
